@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Sprout Nature Explorer",
+    "slug": "sprout-nature-explorer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4CAF50"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sprout.natureexplorer",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Sprout needs your camera to explore nature and identify objects!",
+        "NSPhotoLibraryUsageDescription": "Sprout saves your nature discoveries to your photo album."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4CAF50"
+      },
+      "package": "com.sprout.natureexplorer",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Sprout to use your camera to explore nature!"
+        }
+      ]
+    ]
+  }
+}
